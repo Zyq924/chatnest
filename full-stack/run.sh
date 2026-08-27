@@ -8,4 +8,4 @@ if [ -f .env ]; then
   set +a
 fi
 export AGENT_APP_ROOT="${AGENT_APP_ROOT:-$(pwd)}"
-exec "${PYTHON:-python3}" -m uvicorn app.main:app --host "${HOST:-127.0.0.1}" --port "${PORT:-8787}"
+exec "${PYTHON:-python3}" -m uvicorn app.main:app --host "${HOST:-0.0.0.0}" --port "${PORT:-8787}"
